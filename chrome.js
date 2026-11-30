@@ -44,7 +44,6 @@
       '</div>' +
       '<div class="nav-item"><a>Programmes</a>' +
         '<div class="nav-menu">' +
-          '<a href="' + OWNER_AI + '"' + EXT + '>OWNER/AI</a>' +
           '<a href="' + SPRINTS + '"' + EXT + '>AI Sprints</a>' +
           '<a href="' + AIFM_SERVICES + '"' + EXT + '>AI-First Mindset programmes</a>' +
         '</div>' +
@@ -72,7 +71,7 @@
     '<a href="/ai-training-for-executives/">Executive AI Training</a><a href="/ai-for-business-leaders/">AI for Business Leaders</a>' +
     '<a href="/ai-trainer/">AI Trainer</a>' +
     '<span class="grp">Programmes</span>' +
-    '<a href="' + OWNER_AI + '"' + EXT + '>OWNER/AI</a><a href="' + SPRINTS + '"' + EXT + '>AI Sprints</a><a href="' + AIFM_SERVICES + '"' + EXT + '>AI-First Mindset programmes</a>' +
+    '<a href="' + SPRINTS + '"' + EXT + '>AI Sprints</a><a href="' + AIFM_SERVICES + '"' + EXT + '>AI-First Mindset programmes</a>' +
     '<span class="grp">More</span>' +
     '<a href="/events/">Events</a><a href="/blog/">Blog</a><a href="/books/">Books</a><a href="/media/">Media</a><a href="/authors/">Authors</a>' +
     '<a href="' + CALL + '" class="btn btn-y mnav-cta">Book a discovery call</a>' +
@@ -88,7 +87,7 @@
       '<a href="/workshops/tech-workshop/">Workshops</a><a href="/keynote-speaker/">Keynote Speaker</a><a href="/ai-training-for-executives/">AI Training</a>' +
     '</div>' +
     '<div class="fcol"><h4>Programmes</h4>' +
-      '<a href="' + OWNER_AI + '"' + EXT + '>OWNER/AI</a><a href="' + SPRINTS + '"' + EXT + '>AI Sprints</a><a href="https://aifirstmindset.ai/"' + EXT + '>AI-First Mindset</a>' +
+      '<a href="' + SPRINTS + '"' + EXT + '>AI Sprints</a><a href="https://aifirstmindset.ai/"' + EXT + '>AI-First Mindset</a>' +
     '</div>' +
     '<div class="fcol"><h4>Resources</h4>' +
       '<a href="/blog/">Blog</a><a href="/books/">Books</a><a href="/#newsletter">Newsletter</a><a href="/media/">Media</a><a href="/events/">Events</a>' +
