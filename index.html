@@ -263,8 +263,9 @@
   .rh-long{display:none}.rh-next{flex-direction:column;gap:.45rem}
   .rblob{filter:blur(50px)}
 }
-/* desktop: zoom into the right of the photo so Raj is clear of the card and the slide text is out of frame; card sits left (Nicole, 30 Nov) */
-@media(min-width:701px){.stage{justify-content:flex-start;padding-left:44px}.stage-bg{left:auto;right:0;width:125%;max-width:none;object-position:100% 46%}}
+/* desktop: a wide, full-resolution crop of the original (EO Gurgaon) with Raj on the right, clear of the card; card sits left (Nicole, 30 Nov) */
+.stage picture{display:contents}
+@media(min-width:701px){.stage{justify-content:flex-start;padding-left:44px}.stage-bg{object-position:center 30%}}
 /* phone: hide the header "Book a discovery call" while the hero's own button is on screen */
 @media(max-width:700px){body.hero-cta-on .nav-cta .btn{display:none}}
 /* small phones: "leadership teams" and its underline stay clear of the right edge */
@@ -323,7 +324,7 @@
     </div>
     <!-- 5. the story: a workshop day with Raj, written on a flipchart and ticked off,
          then the page flips to the next chapter. Decorative; the caption carries it. -->
-    <div class="stage"><img class="stage-bg" src="/assets/hero-room-raj.webp" alt="Raj Goodman Anand teaching a room of business leaders" width="1200" height="1200" fetchpriority="high" />
+    <div class="stage"><picture><source media="(min-width:701px)" srcset="/assets/hero-raj-wide-1280.webp 1280w, /assets/hero-raj-wide-2040.webp 2040w" sizes="(min-width:1100px) 1060px, 100vw" width="2039" height="849" /><img class="stage-bg" src="/assets/hero-room-raj.webp" alt="Raj Goodman Anand teaching a room of business leaders" width="1200" height="1200" fetchpriority="high" /></picture>
     <div class="flip" data-flip aria-hidden="true">
       <div class="pad">
         <span class="pad-bind"></span>
