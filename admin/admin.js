@@ -901,13 +901,14 @@ function runSeoChecks(){
 
 // --- BEGIN GENERATED COVERAGE (scripts/update-coverage.mjs — do not edit by hand) ---
 const COVERAGE = {
-  stats: [['326','Tests'],['321','Passed'],['5','Env-gated skips'],['37','Suites'],['75.9%','Lines, instrumented'],['2','Files not exercised']],
+  stats: [['338','Tests'],['333','Passed'],['5','Env-gated skips'],['38','Suites'],['76.2%','Lines, instrumented'],['2','Files not exercised']],
   files: [
     { g:'Public API (serverless)' },
     { f:'api/blog-index.js', l:100, b:83.3, fn:87.5, n:'render-handlers' },
     { f:'api/contact.js', l:100, b:95, fn:100, n:'contact-api' },
     { f:'api/download.js', l:97.4, b:84.6, fn:50, n:'download-api' },
     { f:'api/feed.js', l:100, b:93.8, fn:100, n:'parity-surfaces' },
+    { f:'api/gone.js', l:100, b:100, fn:100, n:'seo-round-1 · 410 handler + vercel.json wiring' },
     { f:'api/linkedin.js', l:100, b:77.8, fn:100, n:'linkedin-api' },
     { f:'api/render-category.js', l:100, b:59.1, fn:85.7, n:'render-handlers' },
     { f:'api/render-post.js', l:100, b:78.3, fn:100, n:'render-handlers' },
@@ -938,7 +939,7 @@ const COVERAGE = {
     { f:'api/_turnstile.js', l:100, b:100, fn:100, n:'turnstile' },
     { g:'Front-end' },
     { f:'common.js', l:64.7, b:88.3, fn:79.7, n:'linkedin-widget, download-modal, forms · reveal/counters/lightbox untested (visual)' },
-    { f:'chrome.js', l:100, b:92.3, fn:100, n:'chrome · nav/footer injection smoke' },
+    { f:'chrome.js', l:100, b:76.9, fn:100, n:'chrome · nav/footer injection smoke' },
     { f:'assets/cookie-consent.js', l:100, b:81.2, fn:96.8, n:'cookie-consent (helpers), cookie-consent-dom (banner/panel)' },
     { f:'admin/admin.js', l:33.1, b:79.8, fn:33.3, n:'admin-editor · picker/alt-bar/helpers; view flows untested' },
     { g:'Scripts' },
