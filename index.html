@@ -263,6 +263,13 @@
   .rh-long{display:none}.rh-next{flex-direction:column;gap:.45rem}
   .rblob{filter:blur(50px)}
 }
+/* desktop: zoom into the right of the photo so Raj is clear of the card and the slide text is out of frame; card sits left (Nicole, 30 Nov) */
+@media(min-width:701px){.stage{justify-content:flex-start;padding-left:44px}.stage-bg{left:auto;right:0;width:125%;max-width:none;object-position:100% 46%}}
+/* phone: hide the header "Book a discovery call" while the hero's own button is on screen */
+@media(max-width:700px){body.hero-cta-on .nav-cta .btn{display:none}}
+/* small phones: "leadership teams" and its underline stay clear of the right edge */
+@media(max-width:420px){.rh-title{font-size:2.2rem}}
+
 @media(prefers-reduced-motion:reduce){
   .rh-title .w,.rh-sub,.rh-cta,.flip,.rh-cap,.rh-next{opacity:1!important;filter:none!important;transform:none!important;transition:none!important}
   .rh-title .hi::after{transform:scaleX(1);transition:none}
@@ -414,7 +421,7 @@
   <div class="wrap lead-grid">
     <div data-reveal>
       <a class="video-card" href="https://www.youtube.com/watch?v=y1Q4uyo8iPM" target="_blank" rel="noopener" aria-label="Watch Raj Goodman's showreel">
-        <img src="https://img.youtube.com/vi/y1Q4uyo8iPM/maxresdefault.jpg" alt="Raj Goodman showreel" loading="lazy"/>
+        <img src="/assets/showreel-workshop.webp" alt="Raj Goodman with business leaders at an AI-First Mindset workshop" width="1280" height="720" loading="lazy"/>
         <span class="play"><span></span></span>
       </a>
     </div>
@@ -467,12 +474,12 @@
     <div class="shead" data-reveal><span class="kick">Testimonials</span><span class="ln"></span></div>
     <h2 data-reveal>What owners and leaders say</h2>
     <div class="tgrid" data-reveal>
-      <div class="quote"><div class="top"><span class="stars">★★★★★</span></div><p>"Incredible and, more importantly, actionable."</p><div class="who">Nadir Khamissa<span>YPO Greater London</span></div></div>
-      <div class="quote"><div class="top"><span class="stars">★★★★★</span></div><p>"The toolkit was game-changing: I can now create AI-powered manuals and podcasts for my team in minutes."</p><div class="who">Vijay Binwani<span>EO Malaysia</span></div></div>
-      <div class="quote"><div class="top"><span class="stars">★★★★★</span></div><p>"Insightful from start to finish; the presentation has already shifted how we think about AI in our firm."</p><div class="who">Ingram Simba<span>RSM East Africa</span></div></div>
-      <div class="quote"><div class="top"><span class="stars">★★★★★</span></div><p>"I loved every minute and can't wait to roll out these ideas across our spa operations."</p><div class="who">Dana Badran<span>SensAsia Spas</span></div></div>
-      <div class="quote"><div class="top"><span class="stars">★★★★★</span></div><p>"Thank you so much for taking out the time and opening up the world of AI to us. It really helped to simplify something that felt so complex. Looking forward to exploring these tools further."</p><div class="who">Ojas Vastani<span>EO Nagpur</span></div></div>
-      <div class="quote"><div class="top"><span class="stars">★★★★★</span></div><p>"Brilliant content, and the hands-on learning made every concept click right away."</p><div class="who">Ravi Venkataramani<span>Kriyadocs</span></div></div>
+      <div class="quote"><p>"Incredible and, more importantly, actionable."</p><div class="who">Nadir Khamissa<span>YPO Greater London</span></div></div>
+      <div class="quote"><p>"The toolkit was game-changing: I can now create AI-powered manuals and podcasts for my team in minutes."</p><div class="who">Vijay Binwani<span>EO Malaysia</span></div></div>
+      <div class="quote"><p>"Insightful from start to finish; the presentation has already shifted how we think about AI in our firm."</p><div class="who">Ingram Simba<span>RSM East Africa</span></div></div>
+      <div class="quote"><p>"I loved every minute and can't wait to roll out these ideas across our spa operations."</p><div class="who">Dana Badran<span>SensAsia Spas</span></div></div>
+      <div class="quote"><p>"Thank you so much for taking out the time and opening up the world of AI to us. It really helped to simplify something that felt so complex. Looking forward to exploring these tools further."</p><div class="who">Ojas Vastani<span>EO Nagpur</span></div></div>
+      <div class="quote"><p>"Brilliant content, and the hands-on learning made every concept click right away."</p><div class="who">Ravi Venkataramani<span>Kriyadocs</span></div></div>
     </div>
     <div style="margin-top:20px" data-reveal><a href="/testimonials/" class="btn btn-line">See all testimonials <span class="ar">→</span></a></div>
   </div>
@@ -488,7 +495,7 @@
       <div class="cred" data-reveal data-delay="80"><span class="ic"><img src="/assets/microphone-2-svgrepo-com-1.svg" alt=""/></span><div><h3>Stages</h3><p>The Foreign &amp; Commonwealth Office, the British Library and the London School of Economics; keynotes for governments across Africa and the Middle East; and a talk on the future of marketing and AI at Google.</p></div></div>
     </div>
     <div class="shorts">
-      <a href="https://www.youtube.com/shorts/U9BAcpIU940" target="_blank" rel="noopener" data-reveal><img src="/assets/short-U9BAcpIU940.webp" alt="Short - Future of Knowledge Sharing" loading="lazy"/><span class="pl"><span></span></span><span class="gcap">Future of Knowledge Sharing</span></a>
+      <a href="https://www.youtube.com/shorts/C6YBzl3VudM" target="_blank" rel="noopener" data-reveal><img src="/assets/short-C6YBzl3VudM.webp" alt="Short - Microsoft AI Chief Just Put a Clock on Your Job" loading="lazy"/><span class="pl"><span></span></span><span class="gcap">A Clock on Your Job</span></a>
       <a href="https://www.youtube.com/shorts/5qT8Pnm-JH8" target="_blank" rel="noopener" data-reveal data-delay="60"><img src="/assets/short-5qT8Pnm-JH8.webp" alt="Short - Smart founders don't use AI like everyone else" loading="lazy"/><span class="pl"><span></span></span><span class="gcap">Smart founders don't use AI like everyone else</span></a>
       <a href="https://www.youtube.com/shorts/MDxPIskM15Y" target="_blank" rel="noopener" data-reveal data-delay="120"><img src="/assets/short-MDxPIskM15Y.webp" alt="Short - Waiting on AI Is Costing Your Business" loading="lazy"/><span class="pl"><span></span></span><span class="gcap">Waiting on AI Is Costing Your Business</span></a>
       <a href="https://www.youtube.com/shorts/NtHw-wi7RcE" target="_blank" rel="noopener" data-reveal data-delay="180"><img src="/assets/short-NtHw-wi7RcE.webp" alt="Short - AI Layoffs Are Not the Real Problem" loading="lazy"/><span class="pl"><span></span></span><span class="gcap">AI Layoffs Are Not the Real Problem</span></a>
@@ -641,5 +648,11 @@
 </footer>
 
 <script src="/common.js"></script>
+<script>
+/* phone: one "Book a discovery call" at a time. The header button hides while the hero button is visible. */
+(function(){var c=document.querySelector('.rh-cta');if(!c||!('IntersectionObserver' in window))return;
+document.body.classList.add('hero-cta-on');
+new IntersectionObserver(function(e){document.body.classList.toggle('hero-cta-on',e[0].isIntersecting);}).observe(c);})();
+</script>
 </body>
 </html>

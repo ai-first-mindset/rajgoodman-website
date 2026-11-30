@@ -125,12 +125,12 @@ main,nav,footer{position:relative;z-index:2}
 .trust{background:var(--bg-2)}
 .trust .lab{font-size:.74rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);white-space:nowrap;flex:none}
 /* no edge fade: every logo that is on screen is fully readable */
-.mrow{overflow:hidden;flex:1}
+.mrow{overflow:hidden;flex:1;padding:3px 0}
 .mtrack{display:flex;align-items:center;gap:54px;animation:scroll 38s linear infinite;width:max-content}
 .trust:hover .mtrack,.trust:focus-within .mtrack{animation-play-state:paused}
 @keyframes scroll{to{transform:translateX(-50%)}}
 /* press marks in muted ink: 7:1 on white (was 62% opacity grey) */
-.pm{white-space:nowrap;color:var(--tx-60);transition:color .25s;line-height:1;flex:none;cursor:default;display:inline-flex;align-items:baseline;gap:.18em}
+.pm{white-space:nowrap;color:var(--tx-60);transition:color .25s;line-height:1.3;flex:none;cursor:default;display:inline-flex;align-items:baseline;gap:.18em}
 .pm:hover{color:var(--tx)}
 @media(prefers-reduced-motion:reduce){
   .mtrack{animation:none;width:auto;flex-wrap:wrap;row-gap:14px;column-gap:36px}
@@ -424,6 +424,7 @@ footer .fcol a:hover{color:#fff;text-decoration:underline;text-underline-offset:
 /* Back-to-top (injected site-wide by common.js) */
 .to-top{position:fixed;right:22px;bottom:22px;z-index:90;width:46px;height:46px;border:0;border-radius:50%;background:var(--navy);color:#fff;font-size:1.35rem;line-height:1;cursor:pointer;box-shadow:0 8px 24px -10px rgba(16,36,44,.5);opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity .25s,transform .25s,visibility .25s,background .2s}
 .to-top.show{opacity:1;visibility:visible;transform:none}
+@media(max-width:700px){.to-top{display:none}} /* phones: fewer floating buttons (Nicole, 30 Nov) */
 .to-top:hover{background:var(--blue-d)}
 .to-top:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
 @media(prefers-reduced-motion:reduce){.to-top{transition:opacity .2s,visibility .2s}}

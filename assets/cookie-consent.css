@@ -112,7 +112,7 @@
   .cc-banner { justify-content: space-between; gap: 8px; padding: 7px 10px; }
   .cc-banner .cc-long { display: none; }
   .cc-banner .cc-short { display: inline; }
-  .cc-banner p { font-size: .76rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .cc-banner p { font-size: .76rem; flex: 1 1 auto; min-width: 74px; } /* wraps to two short lines instead of cutting "Privacy" */
   .cc-banner .cc-actions { gap: 4px; }
   .cc-banner .cc-btn { font-size: .76rem; padding: .45em .6em; }
 }
